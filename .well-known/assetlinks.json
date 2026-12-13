@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.futbolmenajeri.oyun",
+        "sha256_cert_fingerprints": ["B9:7D:24:18:06:C3:9A:17:24:41:33:A0:1E:0D:27:60:D9:D3:18:1F:36:89:99:A9:6F:0E:47:A3:1A:B9:7F:21"]
+      }
+    }]
