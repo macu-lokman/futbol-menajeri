@@ -1,5 +1,5 @@
 // Çevrimdışı oynamak için: önce internetten en yeni sürümü dener, yoksa önbellekteki sürümü açar.
-const CACHE = 'futbol-menajeri-v29';
+const CACHE = 'futbol-menajeri-v30';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

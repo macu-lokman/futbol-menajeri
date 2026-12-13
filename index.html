@@ -3257,6 +3257,7 @@ const preFx=m=>({board:(m.rep-3)*4+(m.board||0),fan:(m.rep-3)*2+(m.fan||0),mrep:
 const fxPills=fx=>[['🎺 Taraftar',fx.fan],['🏛️ Yönetim güveni',fx.board],['⭐ Hoca ünü',fx.mrep]].filter(x=>x[1]).map(([l,v])=>`<span class="${v>0?'grn':'red'}">${l} ${v>0?'+':''}${v}</span>`).join('')||'<span>Dengeli başlangıç</span>';
 function inNext(){if(IN.mode==='new'&&!(IN.name||'').trim())return say('Teknik direktörünün adını yaz.');if(IN.mode==='pre'&&IN.pre==null)return say('Bir teknik direktör seç.');IN.step=2;render();window.scrollTo(0,0);$('.intro')&&($('.intro').scrollTop=0);}
 function startCareer(){const pre=IN.mode==='pre'?PRE_MGR[IN.pre]:null,name=pre?pre.n:(IN.name||'').trim();if(!name)return say('Teknik direktör adını yaz.');if(startSel===null)return say('Bir kulüp seç.');
+  try{localStorage.removeItem('fm_tour');localStorage.removeItem('fm_tips');}catch(e){}TOURI=-1;TOUR_WAIT=false;
   newGame(name,startSel,startLg);
   const fx=pre?preFx(pre):MGR_BG[IN.bg].fx,ut=uT(),old=`${pick(FIRST)} ${pick(LAST)}`;
   S.board=clamp((S.board??60)+(fx.board||0),20,95);S.fan=clamp((S.fan??60)+(fx.fan||0),5,100);S.mrep=clamp((S.mrep||50)+(fx.mrep||0),25,90);
